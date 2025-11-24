@@ -1,0 +1,5 @@
+# Ignore dependency folders
+node_modules/
+
+# Ignore sensitive configuration files
+config.local.json

@@ -1,0 +1,23 @@
+{
+  "name": "iot-mqtt-pubsub-server",
+  "version": "1.0.0",
+  "description": "A client MQTT publisher/subscriber for IoT",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "MQTT",
+    "Pub",
+    "Sub",
+    "IoT",
+    "HiveMQ"
+  ],
+  "author": "Victor Villa",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "mqtt": "^5.14.1"
+  }
+}
